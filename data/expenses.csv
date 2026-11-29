@@ -1,0 +1,6 @@
+id,date,category,amount,note
+1,2026-11-02,Food,120.0,canteen lunch
+2,2026-11-04,Travel,300.0,metro recharge
+3,2026-11-07,Study,650.0,python book
+4,2026-11-10,Food,250.0,dinner
+5,2026-11-14,Shopping,1200.0,headphones
